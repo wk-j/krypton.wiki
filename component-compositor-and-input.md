@@ -22,9 +22,9 @@ frontend ทั้งหมดเป็น TypeScript ล้วน (ไม่ม
 
 ## Key relationships
 
-- รับ byte stream จาก PTY ผ่าน event `pty-output` ของ [Rust backend](component-rust-backend.md) แล้วส่งให้ xterm.js ตีความ
-- ต้องเคารพกติกาใน [ข้อจำกัดเชิงสถาปัตยกรรม](decision-architecture-constraints.md) โดยเฉพาะ keyboard-first, single native window และงบ performance
-- สี theme ถูก apply เป็น CSS custom properties — ดู [Config และ theme](concept-config-and-themes.md)
+- รับ byte stream จาก PTY ผ่าน event `pty-output` ของ [Rust backend](component-rust-backend) แล้วส่งให้ xterm.js ตีความ
+- ต้องเคารพกติกาใน [ข้อจำกัดเชิงสถาปัตยกรรม](decision-architecture-constraints) โดยเฉพาะ keyboard-first, single native window และงบ performance
+- สี theme ถูก apply เป็น CSS custom properties — ดู [Config และ theme](concept-config-and-themes)
 
 ## Sources
 

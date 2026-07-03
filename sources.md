@@ -29,8 +29,8 @@ timestamp: 2026-07-03T22:40:00+07:00
 
 ## Key relationships
 
-- ภาพรวมของระบบที่เอกสารพวกนี้บรรยาย — ดู [ภาพรวม](overview.md)
-- วินัยการอัปเดตเอกสารเมื่อ implement ฟีเจอร์ — ดู [workflow การพัฒนา](workflow-development.md)
+- ภาพรวมของระบบที่เอกสารพวกนี้บรรยาย — ดู [ภาพรวม](overview)
+- วินัยการอัปเดตเอกสารเมื่อ implement ฟีเจอร์ — ดู [workflow การพัฒนา](workflow-development)
 
 ## Sources
 

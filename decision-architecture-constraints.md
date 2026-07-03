@@ -27,7 +27,7 @@ Krypton มีกติกาตายตัวชุดหนึ่งที่
 
 - **ห้ามใช้ `backdrop-filter: blur()`** — ทำให้หน้าต่างค้างบน WKWebView แบบโปร่งใส
 - **ห้ามใช้ fullscreen API ของ macOS** — ทำลายความโปร่งใส ต้องตั้ง position+size เองแทน
-- fd 0/1/2 ต้องถูกจองตอน startup ไม่งั้น log จะกลายเป็น keystroke ปลอมใน shell แรก (รายละเอียดใน [Rust backend](component-rust-backend.md))
+- fd 0/1/2 ต้องถูกจองตอน startup ไม่งั้น log จะกลายเป็น keystroke ปลอมใน shell แรก (รายละเอียดใน [Rust backend](component-rust-backend))
 
 ## ADR
 
@@ -40,8 +40,8 @@ Krypton มีกติกาตายตัวชุดหนึ่งที่
 
 ## Key relationships
 
-- กติกาเหล่านี้กำกับทั้ง [Compositor และระบบ input](component-compositor-and-input.md) และ [Rust backend](component-rust-backend.md)
-- แนวปฏิบัติว่า docs คือ spec ตัวจริง อยู่ใน [workflow การพัฒนา](workflow-development.md)
+- กติกาเหล่านี้กำกับทั้ง [Compositor และระบบ input](component-compositor-and-input) และ [Rust backend](component-rust-backend)
+- แนวปฏิบัติว่า docs คือ spec ตัวจริง อยู่ใน [workflow การพัฒนา](workflow-development)
 
 ## Sources
 

@@ -15,9 +15,9 @@ wiki เก็บเฉพาะความรู้ที่คงทน — �
 
 ## เริ่มอ่านจากตรงไหน
 
-- ยังไม่รู้จัก Krypton เลย → [ภาพรวมของ Krypton](overview.md)
-- สนใจฟีเจอร์เด่น → [ACP harness](component-acp-harness.md)
-- จะเริ่มพัฒนา → [Workflow การพัฒนาและ build](workflow-development.md) และ [ข้อจำกัดเชิงสถาปัตยกรรม](decision-architecture-constraints.md)
-- หาเอกสารต้นทางใน repo → [แหล่งข้อมูลหลัก](sources.md)
+- ยังไม่รู้จัก Krypton เลย → [ภาพรวมของ Krypton](overview)
+- สนใจฟีเจอร์เด่น → [ACP harness](component-acp-harness)
+- จะเริ่มพัฒนา → [Workflow การพัฒนาและ build](workflow-development) และ [ข้อจำกัดเชิงสถาปัตยกรรม](decision-architecture-constraints)
+- หาเอกสารต้นทางใน repo → [แหล่งข้อมูลหลัก](sources)
 
-หน้าทั้งหมดจัดหมวดไว้ที่ [สารบัญ wiki](index.md)
+หน้าทั้งหมดจัดหมวดไว้ที่ [สารบัญ wiki](index)

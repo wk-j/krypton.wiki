@@ -1,7 +1,7 @@
-**[Krypton wiki](Home.md)**
+**[Krypton wiki](Home)**
 
-- [สารบัญทั้งหมด](index.md)
-- [ภาพรวมของ Krypton](overview.md)
-- [ACP harness](component-acp-harness.md)
-- [Workflow การพัฒนา](workflow-development.md)
-- [แหล่งข้อมูลใน repo](sources.md)
+- [สารบัญทั้งหมด](index)
+- [ภาพรวมของ Krypton](overview)
+- [ACP harness](component-acp-harness)
+- [Workflow การพัฒนา](workflow-development)
+- [แหล่งข้อมูลใน repo](sources)

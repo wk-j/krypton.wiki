@@ -23,8 +23,8 @@ config ของผู้ใช้อยู่ที่ `~/.config/krypton/krypt
 
 ## Key relationships
 
-- ฝั่งที่โหลดและเฝ้าดูไฟล์คือ [Rust backend](component-rust-backend.md)
-- ฝั่งที่รับ event แล้ว apply ตัวแปร CSS คือ [Compositor และระบบ input](component-compositor-and-input.md)
+- ฝั่งที่โหลดและเฝ้าดูไฟล์คือ [Rust backend](component-rust-backend)
+- ฝั่งที่รับ event แล้ว apply ตัวแปร CSS คือ [Compositor และระบบ input](component-compositor-and-input)
 
 ## Sources
 

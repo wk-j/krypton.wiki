@@ -13,30 +13,30 @@ timestamp: 2026-07-03T22:40:00+07:00
 
 ## Overview
 
-- [ภาพรวมของ Krypton](overview.md) — Krypton คืออะไร ส่วนหลักต่อกันอย่างไร และคำศัพท์สำคัญ (workspace / window / lane)
+- [ภาพรวมของ Krypton](overview) — Krypton คืออะไร ส่วนหลักต่อกันอย่างไร และคำศัพท์สำคัญ (workspace / window / lane)
 
 ## Components
 
-- [ACP harness](component-acp-harness.md) — ระบบ lane สำหรับสั่งงาน AI coding agent หลายตัว, การประสานงานระหว่าง lane และเครื่องมือควบคุมโดยมนุษย์
-- [Compositor และระบบ input](component-compositor-and-input.md) — หน้าต่าง DOM, ระบบคีย์บอร์ด modal, layout engine และ animation
-- [Rust backend](component-rust-backend.md) — PTY, config/theme, เสียง และ hook server
+- [ACP harness](component-acp-harness) — ระบบ lane สำหรับสั่งงาน AI coding agent หลายตัว, การประสานงานระหว่าง lane และเครื่องมือควบคุมโดยมนุษย์
+- [Compositor และระบบ input](component-compositor-and-input) — หน้าต่าง DOM, ระบบคีย์บอร์ด modal, layout engine และ animation
+- [Rust backend](component-rust-backend) — PTY, config/theme, เสียง และ hook server
 
 ## Workflows
 
-- [Workflow การพัฒนาและ build](workflow-development.md) — คำสั่งพัฒนา/ตรวจสอบ/build และวินัยเรื่องเอกสาร
+- [Workflow การพัฒนาและ build](workflow-development) — คำสั่งพัฒนา/ตรวจสอบ/build และวินัยเรื่องเอกสาร
 
 ## Concepts
 
-- [Config และ theme](concept-config-and-themes.md) — ระบบ config TOML, theme และ hot-reload
+- [Config และ theme](concept-config-and-themes) — ระบบ config TOML, theme และ hot-reload
 
 ## Decisions
 
-- [ข้อจำกัดเชิงสถาปัตยกรรมและเหตุผล](decision-architecture-constraints.md) — กติกาตายตัวของโปรเจกต์ บทเรียนจาก macOS และ ADR ที่ควรรู้
+- [ข้อจำกัดเชิงสถาปัตยกรรมและเหตุผล](decision-architecture-constraints) — กติกาตายตัวของโปรเจกต์ บทเรียนจาก macOS และ ADR ที่ควรรู้
 
 ## Sources
 
-- [แหล่งข้อมูลหลักใน repository](sources.md) — แผนที่เอกสารใน repo และความต่างระหว่าง `docs/wiki/` กับ GitHub Wiki นี้
+- [แหล่งข้อมูลหลักใน repository](sources) — แผนที่เอกสารใน repo และความต่างระหว่าง `docs/wiki/` กับ GitHub Wiki นี้
 
 ---
 
-ประวัติการปรับปรุง wiki อยู่ที่ [log](log.md)
+ประวัติการปรับปรุง wiki อยู่ที่ [log](log)

@@ -36,8 +36,8 @@ backend (`src-tauri/src/hook_server.rs`) เสิร์ฟหน้า read-onl
 
 ## Key relationships
 
-- โค้ด frontend อยู่ที่ `src/acp/` เสิร์ฟโดย hook server ฝั่ง [Rust backend](component-rust-backend.md)
-- สเปกรายฟีเจอร์อยู่ใต้ `docs/` และการตัดสินใจอยู่ใน `docs/adr/` — ดู [แหล่งข้อมูล](sources.md)
+- โค้ด frontend อยู่ที่ `src/acp/` เสิร์ฟโดย hook server ฝั่ง [Rust backend](component-rust-backend)
+- สเปกรายฟีเจอร์อยู่ใต้ `docs/` และการตัดสินใจอยู่ใน `docs/adr/` — ดู [แหล่งข้อมูล](sources)
 
 ## Sources
 

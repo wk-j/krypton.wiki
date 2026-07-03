@@ -25,10 +25,10 @@ Krypton คือ terminal emulator ที่ออกแบบให้ใช�
 
 ระบบแบ่งเป็นสองซีกที่คุยกันผ่าน Tauri IPC:
 
-- ซีก Rust backend ดูแล PTY, config/theme และเสียง — ดู [Rust backend](component-rust-backend.md)
-- ซีก TypeScript frontend เป็น compositor, ระบบคีย์บอร์ด และ layout — ดู [Compositor และระบบ input](component-compositor-and-input.md)
-- ฟีเจอร์เด่นคือ harness สำหรับ AI agent หลายตัว — ดู [ACP harness](component-acp-harness.md)
-- กติกาการออกแบบที่ทั้งระบบต้องเคารพ — ดู [ข้อจำกัดเชิงสถาปัตยกรรม](decision-architecture-constraints.md)
+- ซีก Rust backend ดูแล PTY, config/theme และเสียง — ดู [Rust backend](component-rust-backend)
+- ซีก TypeScript frontend เป็น compositor, ระบบคีย์บอร์ด และ layout — ดู [Compositor และระบบ input](component-compositor-and-input)
+- ฟีเจอร์เด่นคือ harness สำหรับ AI agent หลายตัว — ดู [ACP harness](component-acp-harness)
+- กติกาการออกแบบที่ทั้งระบบต้องเคารพ — ดู [ข้อจำกัดเชิงสถาปัตยกรรม](decision-architecture-constraints)
 
 รูปแบบ IPC มีสองแบบ: **commands** (request/response เช่น `spawn_pty`, `get_config`) และ **events** (streaming เช่น `pty-output`, `theme-changed`) โดยฝั่ง Rust ทำหน้าที่ส่งต่อ byte ดิบจาก PTY เท่านั้น การตีความ VT sequence เป็นงานของ xterm.js ทั้งหมด
 

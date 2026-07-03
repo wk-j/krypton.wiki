@@ -33,9 +33,9 @@ state ที่แชร์กันถูกห่อด้วย `Arc<RwLock<_
 
 ## Key relationships
 
-- คู่สนทนาอีกฝั่งของ IPC คือ [Compositor และระบบ input](component-compositor-and-input.md)
-- hook server คือฐานของ loopback surfaces และ `kryptonctl` ใน [ACP harness](component-acp-harness.md)
-- รูปแบบไฟล์ config อธิบายใน [Config และ theme](concept-config-and-themes.md)
+- คู่สนทนาอีกฝั่งของ IPC คือ [Compositor และระบบ input](component-compositor-and-input)
+- hook server คือฐานของ loopback surfaces และ `kryptonctl` ใน [ACP harness](component-acp-harness)
+- รูปแบบไฟล์ config อธิบายใน [Config และ theme](concept-config-and-themes)
 
 ## Sources
 

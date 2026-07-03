@@ -44,8 +44,8 @@ cargo test -- --nocapture # ให้เห็น stdout/stderr ตอน test
 
 ## Key relationships
 
-- โครงสร้างที่คำสั่งพวกนี้ build อธิบายใน [ภาพรวม](overview.md)
-- กติกา code style และข้อห้าม อยู่ใน [ข้อจำกัดเชิงสถาปัตยกรรม](decision-architecture-constraints.md)
+- โครงสร้างที่คำสั่งพวกนี้ build อธิบายใน [ภาพรวม](overview)
+- กติกา code style และข้อห้าม อยู่ใน [ข้อจำกัดเชิงสถาปัตยกรรม](decision-architecture-constraints)
 
 ## Sources
 
