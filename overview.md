@@ -1,11 +1,11 @@
----
+<!-- okf
 type: overview
 title: ภาพรวมของ Krypton
 description: Krypton คืออะไร ประกอบด้วยส่วนหลักอะไรบ้าง และแต่ละส่วนต่อกันอย่างไร
 resource: README.md
 tags: [tauri, rust, typescript, xterm, acp, terminal-emulator]
 timestamp: 2026-07-03T22:40:00+07:00
----
+-->
 
 # ภาพรวมของ Krypton
 

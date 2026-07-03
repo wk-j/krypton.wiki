@@ -1,11 +1,11 @@
----
+<!-- okf
 type: components
 title: Rust backend — PTY, config, เสียง และ hook server
 description: หน้าที่ของฝั่ง Rust (Tauri v2) ตั้งแต่จัดการ PTY session ไปจนถึงเสิร์ฟ loopback API
 resource: src-tauri/src/
 tags: [rust, tauri, pty, portable-pty, rodio, axum, hot-reload]
 timestamp: 2026-07-03T22:40:00+07:00
----
+-->
 
 # Rust backend
 

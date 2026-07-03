@@ -1,11 +1,11 @@
----
+<!-- okf
 type: sources
 title: บันทึกการปรับปรุง wiki
 description: ประวัติการเปลี่ยนแปลง wiki เรียงตามเวลา พร้อมหลักฐานอ้างอิง
 resource: https://github.com/wk-j/krypton/wiki
 tags: [log, maintenance]
 timestamp: 2026-07-03T22:40:00+07:00
----
+-->
 
 # บันทึกการปรับปรุง wiki
 

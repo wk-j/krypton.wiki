@@ -1,11 +1,11 @@
----
+<!-- okf
 type: components
 title: Compositor และระบบ input ฝั่ง frontend
 description: ระบบจัดการหน้าต่าง DOM, ระบบคีย์บอร์ดแบบ modal, layout engine และ animation ของฝั่ง TypeScript
 resource: src/
 tags: [compositor, input-router, layout, animation, xterm]
 timestamp: 2026-07-03T22:40:00+07:00
----
+-->
 
 # Compositor และระบบ input ฝั่ง frontend
 

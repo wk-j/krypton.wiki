@@ -1,11 +1,11 @@
----
+<!-- okf
 type: decisions
 title: ข้อจำกัดเชิงสถาปัตยกรรมและเหตุผล
 description: กติกาที่ทุกฟีเจอร์ต้องเคารพ — keyboard-first, native window เดียว, ไม่มี framework — พร้อม trade-off ที่แลกมา
 resource: CLAUDE.md
 tags: [architecture, constraints, adr, performance, macos]
 timestamp: 2026-07-03T22:40:00+07:00
----
+-->
 
 # ข้อจำกัดเชิงสถาปัตยกรรมและเหตุผล
 

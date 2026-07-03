@@ -1,11 +1,11 @@
----
+<!-- okf
 type: workflows
 title: Workflow การพัฒนาและ build
 description: คำสั่งที่ใช้พัฒนา ตรวจสอบ และ build Krypton ทั้งฝั่ง frontend และ Rust
 resource: Makefile
 tags: [development, build, cargo, npm, tauri, make]
 timestamp: 2026-07-03T22:40:00+07:00
----
+-->
 
 # Workflow การพัฒนาและ build
 

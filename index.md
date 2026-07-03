@@ -1,11 +1,11 @@
----
+<!-- okf
 type: overview
 title: สารบัญ wiki
 description: ดัชนีหน้า wiki ทั้งหมด จัดตามหมวดความรู้หกหมวด
 resource: https://github.com/wk-j/krypton/wiki
 tags: [index, navigation]
 timestamp: 2026-07-03T22:40:00+07:00
----
+-->
 
 # สารบัญ wiki
 

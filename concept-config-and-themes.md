@@ -1,11 +1,11 @@
----
+<!-- okf
 type: concepts
 title: Config และ theme
 description: ระบบ config แบบ TOML, theme built-in/custom และกลไก hot-reload
 resource: docs/06-configuration.md
 tags: [config, toml, theme, hot-reload, css-custom-properties]
 timestamp: 2026-07-03T22:40:00+07:00
----
+-->
 
 # Config และ theme
 

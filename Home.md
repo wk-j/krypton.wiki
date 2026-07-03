@@ -1,11 +1,11 @@
----
+<!-- okf
 type: overview
 title: Krypton wiki
 description: จุดเริ่มต้นของ wiki — ความรู้ฉบับอ่านง่ายเกี่ยวกับ Krypton terminal emulator และ ACP harness
 resource: https://github.com/wk-j/krypton
 tags: [home, navigation]
 timestamp: 2026-07-03T22:40:00+07:00
----
+-->
 
 # Krypton wiki
 

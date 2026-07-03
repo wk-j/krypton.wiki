@@ -1,11 +1,11 @@
----
+<!-- okf
 type: components
 title: ACP harness — สั่งงาน AI agent หลายตัวจากที่เดียว
 description: ระบบ lane สำหรับรัน external AI coding agent หลายตัวผ่าน Agent Client Protocol พร้อมกลไกประสานงานและควบคุมโดยมนุษย์
 resource: src/acp/
 tags: [acp, harness, lane, mcp, peer-send, orchestrator, kryptonctl]
 timestamp: 2026-07-03T22:40:00+07:00
----
+-->
 
 # ACP harness
 

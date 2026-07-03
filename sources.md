@@ -1,11 +1,11 @@
----
+<!-- okf
 type: sources
 title: แหล่งข้อมูลหลักใน repository
 description: แผนที่เอกสารสำคัญใน repo — spec, ADR, design spec และ code wiki ในตัว repo
 resource: docs/
 tags: [docs, adr, design-spec, progress, code-wiki]
 timestamp: 2026-07-03T22:40:00+07:00
----
+-->
 
 # แหล่งข้อมูลหลักใน repository
 
