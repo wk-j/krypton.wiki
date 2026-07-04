@@ -20,7 +20,7 @@ agent แต่ละตัวรันใน **lane** ของตัวเอ�
 - **Peering** — lane ส่งข้อความหากันผ่าน MCP tools `peer_send` / `peer_list` โดยข้อความเข้าคิวใน inbox ของ lane ปลายทาง แล้วถูกอ่านตอน lane นั้นว่างงาน (idle turn) ถัดไป การ peering ข้าม harness view ได้
 - **Mention fan-out** — พิมพ์ `@mention` หลาย lane เพื่อกระจาย prompt เดียวกันพร้อมกัน
 - **Soft awaiting-peer** — lane รอคำตอบจาก peer ได้โดยไม่ block composer
-- **Handoff memory** — เก็บจุด resume ข้าม session ผ่าน MCP tools `handoff_set` / `handoff_get` / `handoff_list` (เฉพาะเมื่อผู้ใช้สั่ง `#handoff` / `#resume` ไม่ใช่ scratchpad ทุก turn — ดู [MCP tools ในตัว](concept-built-in-mcp-tools))
+- **Handoff memory** — เก็บจุด resume ข้าม session ผ่าน `#handoff` / `#resume` (เรียก MCP tools `handoff_*` — ดู [คำสั่ง # ในตัว](concept-built-in-commands) และ [MCP tools ในตัว](concept-built-in-mcp-tools))
 - **`#review`** — งาน review วิ่งบน `peer_send` ธรรมดา ไม่มี lane mode พิเศษ (ดู ADR/spec 145)
 
 ## การควบคุมโดยมนุษย์
@@ -32,7 +32,7 @@ agent แต่ละตัวรันใน **lane** ของตัวเอ�
 
 ## Loopback surfaces (อ่านอย่างเดียว)
 
-backend (`src-tauri/src/hook_server.rs`) เสิร์ฟหน้า read-only ให้เปิดใน OS browser: lane-monitor dashboard, artifact gallery, docs browser, หน้าอ้างอิง hash commands (`#commands`) และ **หน้าอ้างอิง MCP tools ในตัว** (`#tools` → `/tools`) ทั้งหมดใช้ visual identity เดียวกัน (สเปกใน `DESIGN.binance.md`)
+backend (`src-tauri/src/hook_server.rs`) เสิร์ฟหน้า read-only ให้เปิดใน OS browser: lane-monitor dashboard, artifact gallery, docs browser (`#docs`), หน้าอ้างอิงคำสั่ง `#` (`#commands`) และ MCP tools (`#tools`) ทั้งหมดใช้ visual identity เดียวกัน (สเปกใน `DESIGN.binance.md`)
 
 ## Key relationships
 

@@ -4,7 +4,7 @@ title: สารบัญ wiki
 description: ดัชนีหน้า wiki ทั้งหมด จัดตามหมวดความรู้หกหมวด
 resource: https://github.com/wk-j/krypton/wiki
 tags: [index, navigation]
-timestamp: 2026-07-04T16:40:00+07:00
+timestamp: 2026-07-04T16:50:00+07:00
 -->
 
 # สารบัญ wiki
@@ -27,6 +27,7 @@ timestamp: 2026-07-04T16:40:00+07:00
 
 ## Concepts
 
+- [คำสั่ง # ในตัวของ harness](concept-built-in-commands) — 22 คำสั่งใน palette, dispatch-only, สามหมวด session/surface/agent และ `#commands`
 - [MCP tools ในตัวของ harness](concept-built-in-mcp-tools) — 12 เครื่องมือ `krypton-harness-memory`, หมวดหมู่ และวิธีเปิดหน้า `#tools`
 - [Config และ theme](concept-config-and-themes) — ระบบ config TOML, theme และ hot-reload
 

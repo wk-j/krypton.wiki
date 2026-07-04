@@ -27,6 +27,7 @@ http://127.0.0.1:<hookPort>/mcp/harness/<harnessId>/lane/<laneLabel>
 
 ## วิธีดูรายการและสัญญาเต็ม
 
+- พิมพ์ **`#commands`** ใน composer ของ harness — เปิดหน้า read-only `GET /commands` ใน OS browser (Binance-dark visual ตาม `DESIGN.binance.md`) — ดูรายละเอียดคำสั่ง `#` ทั้งหมดที่ [คำสั่ง # ในตัว](concept-built-in-commands)
 - พิมพ์ **`#tools`** ใน composer ของ harness — เปิดหน้า read-only `GET /tools` ใน OS browser (Binance-dark visual ตาม `DESIGN.binance.md`)
 - หรือเรียก **`GET /tools.json`** จาก hook server โดยตรง — ได้ JSON พร้อมฟิลด์ `category` สำหรับจัดกลุ่มบนหน้า (ฟิลด์นี้ไม่ปนเข้า MCP `tools/list` จริง)
 - คำสั่ง **`#mcp`** แสดงแค่สถานะการเชื่อมต่อ MCP ไม่ใช่รายละเอียดสัญญา

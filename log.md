@@ -9,6 +9,11 @@ timestamp: 2026-07-04T16:40:00+07:00
 
 # บันทึกการปรับปรุง wiki
 
+## 2026-07-04 — เพิ่มหน้าคำสั่ง # ในตัว
+
+- **การกระทำ:** สร้างหน้า [คำสั่ง # ในตัวของ harness](concept-built-in-commands) อธิบาย 22 คำสั่ง palette, dispatch-only (`#docs`, `#fix-issue`), สามหมวด session/surface/agent และ workflow สั้น ๆ อัปเดต `index.md`, `component-acp-harness.md`, cross-link จากหน้า MCP tools
+- **หลักฐาน:** `src/acp/hash-commands.ts`, `docs/185-hash-command-reference-page.md`
+
 ## 2026-07-04 — เพิ่มหน้า MCP tools ในตัวและอัปเดต cross-link
 
 - **การกระทำ:** สร้างหน้า [MCP tools ในตัวของ harness](concept-built-in-mcp-tools) อธิบาย 12 built-in tools ของ `krypton-harness-memory` หกหมวด วิธีเปิด `#tools` และความต่างจาก MCP ภายนอก อัปเดต `index.md`, `component-acp-harness.md`, `component-rust-backend.md`
