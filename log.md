@@ -9,6 +9,11 @@ timestamp: 2026-07-04T16:40:00+07:00
 
 # บันทึกการปรับปรุง wiki
 
+## 2026-07-04 — แก้หน้าคำสั่ง #: docs และ fix-issue อยู่ใน palette แล้ว
+
+- **การกระทำ:** อัปเดตหน้า [คำสั่ง # ในตัว](concept-built-in-commands) ให้ตรงโค้ด — `#docs` และ `#fix-issue` ย้ายเข้า palette (24 คำสั่ง) เหลือแค่ `#console` เป็นนามแฝงที่ไม่โผล่ใน palette
+- **หลักฐาน:** `src/acp/hash-commands.ts` — ย้าย `docs` / `fix-issue` จาก `DISPATCH_ONLY_COMMANDS` เข้า `HASH_COMMANDS`
+
 ## 2026-07-04 — เพิ่มหน้าคำสั่ง # ในตัว
 
 - **การกระทำ:** สร้างหน้า [คำสั่ง # ในตัวของ harness](concept-built-in-commands) อธิบาย 22 คำสั่ง palette, dispatch-only (`#docs`, `#fix-issue`), สามหมวด session/surface/agent และ workflow สั้น ๆ อัปเดต `index.md`, `component-acp-harness.md`, cross-link จากหน้า MCP tools

@@ -1,10 +1,10 @@
 <!-- okf
 type: concepts
 title: คำสั่ง # ในตัวของ harness
-description: คำสั่ง hash ที่ composer ของ ACP harness จัดการเอง — 22 รายการใน palette บวก dispatch-only และวิธีเปิดหน้าอ้างอิง #commands
+description: คำสั่ง hash ที่ composer ของ ACP harness จัดการเอง — 24 รายการใน palette และวิธีเปิดหน้าอ้างอิง #commands
 resource: src/acp/hash-commands.ts
 tags: [hash-commands, harness, composer, session, surface, agent, workflow]
-timestamp: 2026-07-04T16:50:00+07:00
+timestamp: 2026-07-04T16:55:00+07:00
 -->
 
 # คำสั่ง # ในตัวของ harness
@@ -15,9 +15,8 @@ timestamp: 2026-07-04T16:50:00+07:00
 
 คำสั่ง `#` ทั้งหมดถูก dispatch โดย harness เองใน `AcpHarnessView.runHashCommand` รายการอยู่ที่ `HASH_COMMANDS` ใน `src/acp/hash-commands.ts` เป็น single source of truth สำหรับ palette autocomplete และหน้าอ้างอิง `/commands`
 
-- **22 คำสั่ง** โผล่ใน palette (พิมพ์ `#` แล้วเลือกได้)
-- **2 คำสั่ง dispatch-only** — `#docs` และ `#fix-issue` ไม่โผล่ใน palette แต่ทำงานถ้าพิมพ์เต็ม
-- **นามแฝง** — `#console` ทำงานเหมือน `#orchestrator`
+- **24 คำสั่ง** โผล่ใน palette (พิมพ์ `#` แล้วเลือกได้ รวม `#docs` และ `#fix-issue`)
+- **นามแฝง dispatch-only** — `#console` ทำงานเหมือน `#orchestrator` (ตัว `#orchestrator` เองอยู่ใน palette)
 
 หลายคำสั่งฝั่ง agent ไม่ได้แค่เปิดหน้าหรือรีสตาร์ท แต่ **ฉีด system prompt** เข้า lane (เช่น `#handoff`, `#review`, `#polly`) — ข้อความ prompt จริงดูได้ในหน้า `#commands`
 
@@ -53,7 +52,7 @@ timestamp: 2026-07-04T16:50:00+07:00
 | `#gallery` | — | เปิด artifact gallery (pending + live) |
 | `#commands` | — | เปิดหน้าอ้างอิงคำสั่ง `#` นี้ |
 | `#tools` | — | เปิดหน้าอ้างอิง [MCP tools ในตัว](concept-built-in-mcp-tools) |
-| `#docs` | — | เปิด docs browser ของ repo *(dispatch-only — ไม่โผล่ palette)* |
+| `#docs` | — | เปิด docs browser ของ repo |
 
 ## หมวด Agent — workflow, handoff, orchestration
 
@@ -70,7 +69,7 @@ timestamp: 2026-07-04T16:50:00+07:00
 | `#orchestrator` | — | ตั้ง lane นี้เป็น orchestrator seat + เปิด console | นามแฝง: `#console` |
 | `#polly` | `<task>` | orchestration สาม worker (Cursor + Claude + Codex) | workflow · ~3 lanes |
 | `#debby` | `<question>` | brainstorming สองหัว (Claude + Codex) | workflow · ~3 lanes |
-| `#fix-issue` | `<url \| owner/repo#123>` | ดึง GitHub issue แล้วส่งให้ lane ใหม่แก้ | workflow · +1 lane · *dispatch-only* |
+| `#fix-issue` | `<url \| owner/repo#123>` | ดึง GitHub issue แล้วส่งให้ lane ใหม่แก้ | workflow · +1 lane |
 
 ### ลำดับ workflow โดยย่อ
 
