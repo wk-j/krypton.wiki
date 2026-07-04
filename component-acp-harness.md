@@ -4,7 +4,7 @@ title: ACP harness — สั่งงาน AI agent หลายตัวจ�
 description: ระบบ lane สำหรับรัน external AI coding agent หลายตัวผ่าน Agent Client Protocol พร้อมกลไกประสานงานและควบคุมโดยมนุษย์
 resource: src/acp/
 tags: [acp, harness, lane, mcp, peer-send, orchestrator, kryptonctl]
-timestamp: 2026-07-03T22:40:00+07:00
+timestamp: 2026-07-04T16:40:00+07:00
 -->
 
 # ACP harness
@@ -20,7 +20,7 @@ agent แต่ละตัวรันใน **lane** ของตัวเอ�
 - **Peering** — lane ส่งข้อความหากันผ่าน MCP tools `peer_send` / `peer_list` โดยข้อความเข้าคิวใน inbox ของ lane ปลายทาง แล้วถูกอ่านตอน lane นั้นว่างงาน (idle turn) ถัดไป การ peering ข้าม harness view ได้
 - **Mention fan-out** — พิมพ์ `@mention` หลาย lane เพื่อกระจาย prompt เดียวกันพร้อมกัน
 - **Soft awaiting-peer** — lane รอคำตอบจาก peer ได้โดยไม่ block composer
-- **Shared memory** — เก็บ/อ่าน state ข้าม turn ผ่าน harness MCP memory server (ใช้แบบ handoff-only)
+- **Handoff memory** — เก็บจุด resume ข้าม session ผ่าน MCP tools `handoff_set` / `handoff_get` / `handoff_list` (เฉพาะเมื่อผู้ใช้สั่ง `#handoff` / `#resume` ไม่ใช่ scratchpad ทุก turn — ดู [MCP tools ในตัว](concept-built-in-mcp-tools))
 - **`#review`** — งาน review วิ่งบน `peer_send` ธรรมดา ไม่มี lane mode พิเศษ (ดู ADR/spec 145)
 
 ## การควบคุมโดยมนุษย์
@@ -32,7 +32,7 @@ agent แต่ละตัวรันใน **lane** ของตัวเอ�
 
 ## Loopback surfaces (อ่านอย่างเดียว)
 
-backend (`src-tauri/src/hook_server.rs`) เสิร์ฟหน้า read-only ให้เปิดใน OS browser: lane-monitor dashboard, artifact gallery และ docs browser ทั้งหมดใช้ visual identity เดียวกัน (สเปกใน `DESIGN.binance.md`)
+backend (`src-tauri/src/hook_server.rs`) เสิร์ฟหน้า read-only ให้เปิดใน OS browser: lane-monitor dashboard, artifact gallery, docs browser, หน้าอ้างอิง hash commands (`#commands`) และ **หน้าอ้างอิง MCP tools ในตัว** (`#tools` → `/tools`) ทั้งหมดใช้ visual identity เดียวกัน (สเปกใน `DESIGN.binance.md`)
 
 ## Key relationships
 

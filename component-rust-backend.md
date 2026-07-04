@@ -4,7 +4,7 @@ title: Rust backend — PTY, config, เสียง และ hook server
 description: หน้าที่ของฝั่ง Rust (Tauri v2) ตั้งแต่จัดการ PTY session ไปจนถึงเสิร์ฟ loopback API
 resource: src-tauri/src/
 tags: [rust, tauri, pty, portable-pty, rodio, axum, hot-reload]
-timestamp: 2026-07-03T22:40:00+07:00
+timestamp: 2026-07-04T16:40:00+07:00
 -->
 
 # Rust backend
@@ -16,7 +16,7 @@ timestamp: 2026-07-03T22:40:00+07:00
 - **PTY** — spawn/read/write/resize session ผ่าน `portable-pty` แล้วส่งต่อ byte ดิบขึ้น frontend ทาง event `pty-output` โดย*ไม่*ตีความ VT sequence เอง (เป็นงานของ xterm.js)
 - **Config และ theme** — โหลด TOML จาก `~/.config/krypton/krypton.toml`, resolve theme (built-in และ custom) และเฝ้าดู config directory เพื่อ hot-reload (debounce 300ms ผ่าน crate `notify`)
 - **เสียง** — `sound.rs` ใช้ `rodio` บน audio thread แยก เล่น WAV pack ที่ bundle มาเป็น Tauri resource
-- **Hook server** (`hook_server.rs`, ใช้ axum) — เสิร์ฟ loopback surfaces ของ harness (lane monitor, artifact gallery, docs browser) และ control API ที่ `kryptonctl` ใช้
+- **Hook server** (`hook_server.rs`, ใช้ axum) — เสิร์ฟ loopback surfaces ของ harness (lane monitor, artifact gallery, docs browser, `/commands`, `/tools`), MCP server ในตัว `krypton-harness-memory` ต่อ lane (`/mcp/harness/...`) และ control API ที่ `kryptonctl` ใช้
 
 state ที่แชร์กันถูกห่อด้วย `Arc<RwLock<_>>` และ manage ผ่าน Tauri ส่วน command ทุกตัวคืนค่า `Result<T, String>` เพื่อให้ serialize ข้าม IPC ได้ และต้องลงทะเบียนใน `lib.rs` ผ่าน `.invoke_handler(tauri::generate_handler![...])`
 

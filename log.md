@@ -4,10 +4,15 @@ title: บันทึกการปรับปรุง wiki
 description: ประวัติการเปลี่ยนแปลง wiki เรียงตามเวลา พร้อมหลักฐานอ้างอิง
 resource: https://github.com/wk-j/krypton/wiki
 tags: [log, maintenance]
-timestamp: 2026-07-03T22:40:00+07:00
+timestamp: 2026-07-04T16:40:00+07:00
 -->
 
 # บันทึกการปรับปรุง wiki
+
+## 2026-07-04 — เพิ่มหน้า MCP tools ในตัวและอัปเดต cross-link
+
+- **การกระทำ:** สร้างหน้า [MCP tools ในตัวของ harness](concept-built-in-mcp-tools) อธิบาย 12 built-in tools ของ `krypton-harness-memory` หกหมวด วิธีเปิด `#tools` และความต่างจาก MCP ภายนอก อัปเดต `index.md`, `component-acp-harness.md`, `component-rust-backend.md`
+- **หลักฐาน:** `docs/186-mcp-tool-reference-page.md`, `bus_tool_descriptors()` ใน `src-tauri/src/hook_server.rs`, `docs/165-memory-handoff-only.md`
 
 ## 2026-07-03 — แก้ลิงก์ภายในให้ชี้หน้า render แทนไฟล์ดิบ
 
