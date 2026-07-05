@@ -20,6 +20,7 @@ timestamp: 2026-07-04T16:50:00+07:00
 - [ACP harness](component-acp-harness) — ระบบ lane สำหรับสั่งงาน AI coding agent หลายตัว, การประสานงานระหว่าง lane และเครื่องมือควบคุมโดยมนุษย์
 - [Compositor และระบบ input](component-compositor-and-input) — หน้าต่าง DOM, ระบบคีย์บอร์ด modal, layout engine และ animation
 - [Rust backend](component-rust-backend) — PTY, config/theme, เสียง และ hook server
+- [การติดตามการใช้งาน LLM provider](component-usage-tracking) — ดึงโควตา/เครดิตของแต่ละ provider (Claude/Codex/Copilot/Cursor) รวมถึง Fable weekly meter และการนับ token ต่อ session
 
 ## Workflows
 

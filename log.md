@@ -9,6 +9,11 @@ timestamp: 2026-07-04T16:40:00+07:00
 
 # บันทึกการปรับปรุง wiki
 
+## 2026-07-05 — เพิ่มหน้าการติดตามการใช้งาน LLM provider
+
+- **การกระทำ:** สร้างหน้า [การติดตามการใช้งาน LLM provider](component-usage-tracking) อธิบายสองระบบ (โควตา/เครดิตระดับบัญชี vs. token ต่อ session), poller ต่อ provider, cache/429 backoff, ชิปเครดิตบนขอบหน้าต่าง และฟีเจอร์ Fable weekly meter (parse array `limits`) อัปเดต `index.md`
+- **หลักฐาน:** `src-tauri/src/usage.rs` (`usage_fetch_*`, `scoped_windows_from`), `src/usage-store.ts`, `src/usage-view.ts`, `docs/187-claude-fable-weekly-usage.md`, `docs/151/152/153`, commit `069d61b`
+
 ## 2026-07-04 — แก้หน้าคำสั่ง #: docs และ fix-issue อยู่ใน palette แล้ว
 
 - **การกระทำ:** อัปเดตหน้า [คำสั่ง # ในตัว](concept-built-in-commands) ให้ตรงโค้ด — `#docs` และ `#fix-issue` ย้ายเข้า palette (24 คำสั่ง) เหลือแค่ `#console` เป็นนามแฝงที่ไม่โผล่ใน palette
