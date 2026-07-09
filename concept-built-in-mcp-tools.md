@@ -72,7 +72,7 @@ http://127.0.0.1:<hookPort>/mcp/harness/<harnessId>/lane/<laneLabel>
 | `attention_flag` | ยก **หนึ่ง** การตัดสินใจที่มนุษย์น่าจะอยากชี้แจง หลังเจอทางแยกจริง — non-blocking มี `chosen` แล้วทำงานต่อ |
 | `attention_resolve` | ปิด item ที่ lane เคย flag เองเมื่อคำถามชัดแล้ว |
 
-คิวจัดลำดับตาม `reversibility` (irreversible มาก่อน) — ไม่ pause agent
+คิวจัดลำดับตาม `reversibility` (irreversible มาก่อน) — ไม่ pause agent ดูแนวคิดเบื้องหลังและวงจรใช้งานเต็มที่ [Attention flag และแนวคิด attention triage](concept-attention-triage)
 
 ### Review — บันทึกผล review และชี้ diff
 

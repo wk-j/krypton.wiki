@@ -9,6 +9,11 @@ timestamp: 2026-07-04T16:40:00+07:00
 
 # บันทึกการปรับปรุง wiki
 
+## 2026-07-09 — เพิ่มหน้า attention flag / attention triage
+
+- **การกระทำ:** สร้างหน้า [Attention flag และแนวคิด attention triage](concept-attention-triage) อธิบายแนวคิด (attention มนุษย์เป็น serial bottleneck, self-report, router ไม่ใช่ gatekeeper, non-blocking), กลไก `attention_flag` / `attention_resolve` (หกฟิลด์, presence floor, demand queue เรียงตาม reversibility), overlay `Leader ;` + gauge, silent pile และความเสี่ยงที่ยอมรับ อัปเดต `index.md` และ cross-link จาก `component-acp-harness.md`, `concept-built-in-mcp-tools.md`
+- **หลักฐาน:** `docs/128-attention-triage.md`, `docs/adr/0001-attention-triage-self-reported-router.md`, `docs/138-attention-gauge-weight-dynamic.md`, `src/acp/attention-triage.ts`, `src/acp/attention-overlay.ts`
+
 ## 2026-07-05 — เพิ่มหน้าการติดตามการใช้งาน LLM provider
 
 - **การกระทำ:** สร้างหน้า [การติดตามการใช้งาน LLM provider](component-usage-tracking) อธิบายสองระบบ (โควตา/เครดิตระดับบัญชี vs. token ต่อ session), poller ต่อ provider, cache/429 backoff, ชิปเครดิตบนขอบหน้าต่าง และฟีเจอร์ Fable weekly meter (parse array `limits`) อัปเดต `index.md`

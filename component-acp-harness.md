@@ -25,7 +25,7 @@ agent แต่ละตัวรันใน **lane** ของตัวเอ�
 
 ## การควบคุมโดยมนุษย์
 
-- **Attention triage** — agent ยกเฉพาะการตัดสินใจที่ยากจริง กลับตัวลำบาก หรือกำกวม ขึ้นคิว review ของมนุษย์แบบ non-blocking
+- **Attention triage** — agent ยกเฉพาะการตัดสินใจที่ยากจริง กลับตัวลำบาก หรือกำกวม ขึ้นคิว review ของมนุษย์แบบ non-blocking (แนวคิดและกลไกเต็มที่ [Attention flag และแนวคิด attention triage](concept-attention-triage))
 - **Directive management** — เขียน directive กลาง preview ผล แล้ว apply ให้ lane ได้จาก dialog เดียว
 - **Orchestrator console** — lane พิเศษ (≤1 ต่อ harness) เปิด console เต็มจอด้วย `#orchestrator` ไว้ dispatch งาน ตอบ permission ของ lane อื่นโดยไม่ต้องสลับหน้า และ interrupt/kill/restart lane — หลักการคือ *AI เป็นเจ้าของการประสานงาน มนุษย์เป็นเจ้าของ judgement และปุ่ม kill*
 - **`kryptonctl`** — CLI ควบคุม Krypton ที่กำลังรันผ่าน authenticated loopback HTTP ใช้ดู harness/lane ส่ง prompt รอจน lane เสร็จ และอ่าน transcript ได้ แต่เป็น controller เท่านั้น ปลอมตัวเป็น lane หรือส่ง peer message ไม่ได้
