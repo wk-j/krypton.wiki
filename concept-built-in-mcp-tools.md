@@ -1,10 +1,10 @@
 <!-- okf
 type: concepts
 title: MCP tools ในตัวของ harness
-description: 12 เครื่องมือ MCP ที่ Krypton ให้ทุก lane ผ่านเซิร์ฟเวอร์ krypton-harness-memory — หมวดหมู่ สัญญาใช้งาน และวิธีเปิดหน้าอ้างอิง
+description: 13 เครื่องมือ MCP ที่ Krypton ให้ทุก lane ผ่านเซิร์ฟเวอร์ krypton-harness-memory — หมวดหมู่ สัญญาใช้งาน และวิธีเปิดหน้าอ้างอิง
 resource: src-tauri/src/hook_server.rs
 tags: [mcp, harness-memory, handoff, peering, artifact, attention, review, tools]
-timestamp: 2026-07-04T16:40:00+07:00
+timestamp: 2026-07-16T19:20:00+07:00
 -->
 
 # MCP tools ในตัวของ harness
@@ -19,7 +19,7 @@ timestamp: 2026-07-04T16:40:00+07:00
 http://127.0.0.1:<hookPort>/mcp/harness/<harnessId>/lane/<laneLabel>
 ```
 
-ตอน `session/new` ของ ACP harness จะส่ง descriptor นี้เข้า `mcpServers` ให้ lane ที่ adapter รองรับ HTTP MCP ทุกตัวได้เห็นเครื่องมือชุดเดียวกัน **12 รายการ** — ไม่แยกตาม backend หรือ model
+ตอน `session/new` ของ ACP harness จะส่ง descriptor นี้เข้า `mcpServers` ให้ lane ที่ adapter รองรับ HTTP MCP ทุกตัวได้เห็นเครื่องมือชุดเดียวกัน **13 รายการ** — ไม่แยกตาม backend หรือ model
 
 แหล่งความจริงของชื่อ tool, คำอธิบาย (agent-facing description) และ JSON Schema อยู่ใน Rust ที่ `bus_tool_descriptors()` ใน `hook_server.rs` หน้า `/tools` ใน browser ดึง payload เดียวกันมาแสดง จึงไม่ drift จากสิ่งที่ lane เรียกจริง
 
@@ -34,7 +34,7 @@ http://127.0.0.1:<hookPort>/mcp/harness/<harnessId>/lane/<laneLabel>
 
 หน้า `/tools` ไม่ต้องรอ harness ลงทะเบียน — descriptor มาจาก compile-time data จึงเต็มทันทีที่ hook server รัน
 
-## หมวดหมู่และเครื่องมือ (12 รายการ)
+## หมวดหมู่และเครื่องมือ (13 รายการ)
 
 ### Memory — handoff ข้าม session
 
@@ -91,7 +91,7 @@ http://127.0.0.1:<hookPort>/mcp/harness/<harnessId>/lane/<laneLabel>
 
 | | Built-in (`krypton-harness-memory`) | User-configured (`.mcp.json`) |
 |--|-----------------------------------|--------------------------------|
-| จำนวน tool | 12 ตัวคงที่ทุก lane | ขึ้นกับ server ที่ตั้ง |
+| จำนวน tool | 13 ตัวคงที่ทุก lane | ขึ้นกับ server ที่ตั้ง |
 | แหล่ง descriptor | Rust compile-time | แต่ละ external server |
 | ขอบเขต | ประสาน harness, handoff, artifact, triage | ทั่วไป (filesystem, shell, …) |
 | หน้าอ้างอิงในแอป | `/tools` | ไม่มีหน้ารวมใน Krypton |

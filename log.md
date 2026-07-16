@@ -9,6 +9,11 @@ timestamp: 2026-07-04T16:40:00+07:00
 
 # บันทึกการปรับปรุง wiki
 
+## 2026-07-16 — audit: refresh หน้าคำสั่ง # และแก้ตัวนับ MCP tools
+
+- **การกระทำ:** ปิด conflict ที่บันทึกไว้ในรายการก่อนหน้า — rewrite ตารางทั้งสามหมวดของ [คำสั่ง # ในตัวของ harness](concept-built-in-commands) จาก 24 เป็น **33 คำสั่ง** ตาม `HASH_COMMANDS` ปัจจุบัน (แทน `#fix-issue` เดิมด้วยชุด GitHub-issue verbs เจ็ดตัวจาก specs 178/190–192, เพิ่ม `#ticket`, `#analyses`, `#salty` และกติกา no-ref resolve ไปที่ working ticket) พร้อมลำดับ workflow ย่อของ Salty/Dispatch/Handle และแก้ตัวนับในหน้า [MCP tools ในตัวของ harness](concept-built-in-mcp-tools) จาก 12 เป็น **13 รายการ** (ตารางมีครบ 13 อยู่แล้ว ผิดเฉพาะเลขสรุปสี่จุด) อัปเดตคำอธิบายทั้งสองรายการใน `index.md`
+- **หลักฐาน:** `src/acp/hash-commands.ts` (`HASH_COMMANDS` 33 รายการ, `commandMeta()` หมวด session 10 / surface 6 / agent 17), `bus_tool_descriptors()` ใน `src-tauri/src/hook_server.rs` (13 tools), `docs/194-working-ticket-picker.md`, `docs/195-salty-tiered-orchestration.md`
+
 ## 2026-07-16 — เพิ่มหน้า workflow #salty (spec 195)
 
 - **การกระทำ:** สร้างหน้า [Workflow #salty — orchestration แบบแบ่งชั้น model](workflow-salty-orchestration) อธิบายทีมงานสี่บทบาท (mechanical/thinker/codex-peer/+fellow), ลำดับ plan → pushback → จ่ายงานตามชั้น → ตรวจ + cross-review → สังเคราะห์, กลไก model ต่อ lane แบบไม่เดา, และข้อแตกต่างจาก gist ต้นทาง (ไม่มี merge worktree, attention flag แทนการถามทุกครั้ง) อัปเดต `index.md`

@@ -30,8 +30,8 @@ timestamp: 2026-07-04T16:50:00+07:00
 ## Concepts
 
 - [Attention flag และแนวคิด attention triage](concept-attention-triage) — agent ยกทางแยกสำคัญขึ้นคิว review ของมนุษย์แบบ non-blocking, trust model แบบ self-report และความเสี่ยงที่ยอมรับ
-- [คำสั่ง # ในตัวของ harness](concept-built-in-commands) — 22 คำสั่งใน palette, dispatch-only, สามหมวด session/surface/agent และ `#commands`
-- [MCP tools ในตัวของ harness](concept-built-in-mcp-tools) — 12 เครื่องมือ `krypton-harness-memory`, หมวดหมู่ และวิธีเปิดหน้า `#tools`
+- [คำสั่ง # ในตัวของ harness](concept-built-in-commands) — 33 คำสั่งใน palette สามหมวด session/surface/agent, นามแฝง dispatch-only และ `#commands`
+- [MCP tools ในตัวของ harness](concept-built-in-mcp-tools) — 13 เครื่องมือ `krypton-harness-memory`, หมวดหมู่ และวิธีเปิดหน้า `#tools`
 - [Config และ theme](concept-config-and-themes) — ระบบ config TOML, theme และ hot-reload
 
 ## Decisions
