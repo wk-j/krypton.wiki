@@ -9,6 +9,12 @@ timestamp: 2026-07-04T16:40:00+07:00
 
 # บันทึกการปรับปรุง wiki
 
+## 2026-07-16 — เพิ่มหน้า workflow #salty (spec 195)
+
+- **การกระทำ:** สร้างหน้า [Workflow #salty — orchestration แบบแบ่งชั้น model](workflow-salty-orchestration) อธิบายทีมงานสี่บทบาท (mechanical/thinker/codex-peer/+fellow), ลำดับ plan → pushback → จ่ายงานตามชั้น → ตรวจ + cross-review → สังเคราะห์, กลไก model ต่อ lane แบบไม่เดา, และข้อแตกต่างจาก gist ต้นทาง (ไม่มี merge worktree, attention flag แทนการถามทุกครั้ง) อัปเดต `index.md`
+- **หลักฐาน:** `docs/195-salty-tiered-orchestration.md`, `src/acp/salty.ts`, `docs/PROGRESS.md` (landing 2026-07-16), gist ต้นทางของ SaltyAom
+- **ความ stale ที่พบระหว่างทำ (ยังไม่แก้):** หน้า [คำสั่ง # ในตัวของ harness](concept-built-in-commands) นับ "24 คำสั่ง" และยังมี `#fix-issue` — โค้ดปัจจุบัน (`HASH_COMMANDS`) มี 33 คำสั่ง รวมชุด GitHub-issue verbs (specs 178/190–192), `#ticket` (spec 194), `#analyses` และ `#salty` ใหม่ — ควร refresh หน้านั้นทั้งตารางในรอบ maintenance ถัดไป
+
 ## 2026-07-09 — เพิ่มหน้า attention flag / attention triage
 
 - **การกระทำ:** สร้างหน้า [Attention flag และแนวคิด attention triage](concept-attention-triage) อธิบายแนวคิด (attention มนุษย์เป็น serial bottleneck, self-report, router ไม่ใช่ gatekeeper, non-blocking), กลไก `attention_flag` / `attention_resolve` (หกฟิลด์, presence floor, demand queue เรียงตาม reversibility), overlay `Leader ;` + gauge, silent pile และความเสี่ยงที่ยอมรับ อัปเดต `index.md` และ cross-link จาก `component-acp-harness.md`, `concept-built-in-mcp-tools.md`

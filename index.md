@@ -25,6 +25,7 @@ timestamp: 2026-07-04T16:50:00+07:00
 ## Workflows
 
 - [Workflow การพัฒนาและ build](workflow-development) — คำสั่งพัฒนา/ตรวจสอบ/build และวินัยเรื่องเอกสาร
+- [Workflow #salty — orchestration แบบแบ่งชั้น model](workflow-salty-orchestration) — lane เดียววางแผน, executor ผูก model ตามความถนัด (Sonnet/Opus/Codex/Fable), ด่าน pushback ก่อนเขียนโค้ด
 
 ## Concepts
 
