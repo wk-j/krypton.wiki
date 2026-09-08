@@ -31,6 +31,7 @@ timestamp: 2026-08-30T00:00:00+07:00
 ## Concepts
 
 - [Attention flag และแนวคิด attention triage](concept-attention-triage) — agent ยกทางแยกสำคัญขึ้นคิว review ของมนุษย์แบบ non-blocking, trust model แบบ self-report และความเสี่ยงที่ยอมรับ
+- [Codex Guardian และ Auto-review](concept-codex-auto-review-guardian): เส้นทางของ approval request ที่ข้าม sandbox ตั้งแต่ reviewer agent รับ context จนถึง fail-closed, retry และ circuit breaker
 - [คำสั่ง # ในตัวของ harness](concept-built-in-commands) — 33 คำสั่งใน palette สามหมวด session/surface/agent, นามแฝง dispatch-only และ `#commands`
 - [MCP tools ในตัวของ harness](concept-built-in-mcp-tools) — 13 เครื่องมือ `krypton-harness-memory`, หมวดหมู่ และวิธีเปิดหน้า `#tools`
 - [Config และ theme](concept-config-and-themes) — ระบบ config TOML, theme และ hot-reload
