@@ -4,7 +4,7 @@ title: ACP harness — สั่งงาน AI agent หลายตัวจ�
 description: ระบบ lane สำหรับรัน external AI coding agent หลายตัวผ่าน Agent Client Protocol พร้อมกลไกประสานงานและควบคุมโดยมนุษย์
 resource: src/acp/
 tags: [acp, harness, lane, mcp, peer-send, orchestrator, kryptonctl]
-timestamp: 2026-07-04T16:40:00+07:00
+timestamp: 2026-09-13T02:15:00+07:00
 -->
 
 # ACP harness
@@ -37,6 +37,7 @@ backend (`src-tauri/src/hook_server.rs`) เสิร์ฟหน้า read-onl
 ## Key relationships
 
 - โค้ด frontend อยู่ที่ `src/acp/` เสิร์ฟโดย hook server ฝั่ง [Rust backend](component-rust-backend)
+- ถ้า project และ agent อยู่บนเครื่องอื่น ใช้ [Remote ACP Harness ผ่าน SSH](workflow-remote-acp-harness)
 - สเปกรายฟีเจอร์อยู่ใต้ `docs/` และการตัดสินใจอยู่ใน `docs/adr/` — ดู [แหล่งข้อมูล](sources)
 
 ## Sources

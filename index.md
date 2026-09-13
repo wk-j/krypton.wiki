@@ -4,7 +4,7 @@ title: สารบัญ wiki
 description: ดัชนีหน้า wiki ทั้งหมด จัดตามหมวดความรู้หกหมวด
 resource: https://github.com/wk-j/krypton/wiki
 tags: [index, navigation]
-timestamp: 2026-08-30T00:00:00+07:00
+timestamp: 2026-09-13T02:15:00+07:00
 -->
 
 # สารบัญ wiki
@@ -27,6 +27,7 @@ timestamp: 2026-08-30T00:00:00+07:00
 - [Workflow การพัฒนาและ build](workflow-development) — คำสั่งพัฒนา/ตรวจสอบ/build และวินัยเรื่องเอกสาร
 - [Krypton ทำงานกับ GitHub issue อย่างไร](workflow-github-issues): ตั้ง working ticket ส่ง issue ให้ ACP lane วิเคราะห์ แก้ โพสต์ comment และติดตามสถานะแบบสด
 - [Workflow #salty — orchestration แบบแบ่งชั้น model](workflow-salty-orchestration) — lane เดียววางแผน, executor ผูก model ตามความถนัด (Sonnet/Opus/Codex/Fable), ด่าน pushback ก่อนเขียนโค้ด
+- [Remote ACP Harness ผ่าน SSH](workflow-remote-acp-harness) — เปิด Harness จาก SSH session หรือ profile, ติดตั้ง helper อัตโนมัติ และแยกงานที่รันบน local/remote
 
 ## Concepts
 

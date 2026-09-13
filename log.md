@@ -4,10 +4,15 @@ title: บันทึกการปรับปรุง wiki
 description: ประวัติการเปลี่ยนแปลง wiki เรียงตามเวลา พร้อมหลักฐานอ้างอิง
 resource: https://github.com/wk-j/krypton/wiki
 tags: [log, maintenance]
-timestamp: 2026-07-04T16:40:00+07:00
+timestamp: 2026-09-13T02:15:00+07:00
 -->
 
 # บันทึกการปรับปรุง wiki
+
+## 2026-09-13 — เพิ่มหน้า Remote ACP Harness ผ่าน SSH
+
+- **การกระทำ:** สร้างหน้า [Remote ACP Harness ผ่าน SSH](workflow-remote-acp-harness) อธิบายวิธีเปิดจาก SSH session และ profile, กลไกติดตั้ง `krypton-remote` อัตโนมัติ, การแบ่งงานระหว่าง local/remote, security boundary, reconnect, platform ที่รองรับ และวิธีแก้ปัญหา พร้อมเพิ่มลิงก์ใน `index.md` และ `component-acp-harness.md`
+- **หลักฐาน:** [spec 247](https://github.com/wk-j/krypton/blob/master/docs/247-remote-acp-harness.md), [`remote_harness.rs`](https://github.com/wk-j/krypton/blob/master/src-tauri/src/remote_harness.rs), [`krypton-remote`](https://github.com/wk-j/krypton/tree/master/src-tauri/remote-runtime), [release workflow](https://github.com/wk-j/krypton/blob/master/.github/workflows/remote-runtime-release.yml), commit [`5024502`](https://github.com/wk-j/krypton/commit/502450215b6856325c777dec1f48504c7267c735)
 
 ## 2026-07-16 — audit: refresh หน้าคำสั่ง # และแก้ตัวนับ MCP tools
 
